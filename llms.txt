@@ -1,0 +1,19 @@
+# property-maintenance-ab-java-ab-test-property-java-m
+
+> Stable property-management experiment assignments with Java and Infrai.
+
+## What this repository proves
+
+User outcome: A compact Java service core that keeps maintenance experiment assignments stable by tenant identity.
+Use case: property-ab-testing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `flags.get_value`
+
+Infrai capabilities used: flags.get_value, auth.user.get
+Runnable entry points: see README.md
+Verification sources: `src/test/java/com/example/propertyab/PropertyExperimentServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
